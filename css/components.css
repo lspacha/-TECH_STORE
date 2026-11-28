@@ -1,3 +1,129 @@
 @charset "utf-8";
-/* CSS Document */
+
+.tabla-contenedor {
+  grid-column: 1 / -1;
+  overflow-x: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.tabla-tarifas {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tabla-tarifas caption {
+  padding: 0.75rem 1rem;
+  color: #0f766e;
+  font-weight: 600;
+  text-align: left;
+}
+
+.tabla-tarifas th,
+.tabla-tarifas td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.tabla-tarifas th {
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+.tabla-tarifas tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla-tarifas th:last-child,
+.tabla-tarifas td:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.insignia-descuento {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #b91c1c;
+  color: #ffffff;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+nav a {
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #5eead4;
+}
+
+#productos article {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#productos article:hover {
+  border-color: #0f766e;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.tabla-tarifas tbody tr:hover {
+  background-color: #f0fdfa;
+}
+
+#productos {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 815px) {
+  #productos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 1rem;
+    text-align: center;
+  }
+
+  nav {
+    gap: 0.5rem;
+    padding: 0.75rem;
+  }
+
+  nav a {
+    padding: 0.5rem;
+  }
+
+  main {
+    padding: 1.25rem 1rem;
+  }
+
+  section h2 {
+    font-size: 1.25rem;
+  }
+
+  #productos {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  #productos article {
+    padding: 1rem;
+  }
+
+  #productos img {
+    height: auto;
+  }
+
+  .tabla-tarifas th,
+  .tabla-tarifas td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+}
 
