@@ -1,3 +1,119 @@
 @charset "utf-8";
 /* CSS Document */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1e293b;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1.25rem 2rem;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  letter-spacing: 0.4px;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+section h2 {
+  font-size: 1.5rem;
+  color: #0f766e;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #cbd5e1;
+}
+
+footer {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 1.25rem 1.5rem;
+  font-size: 0.9rem;
+}
+
+nav {
+  background-color: #1e293b;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#inicio,
+#servicios,
+#contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+#productos h2 {
+  grid-column: 1 / -1;
+}
+
+#productos article {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+#productos img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+#productos h3 {
+  font-size: 1.15rem;
+  color: #0f172a;
+}
+
+#productos p {
+  color: #475569;
+  font-size: 0.95rem;
+}
