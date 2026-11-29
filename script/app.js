@@ -130,7 +130,29 @@ if (iniciar) {
     resumen += "\nDescuento: -$" + descuento.toFixed(2);
     resumen += "\nTotal: $" + total.toFixed(2);
     alert(resumen);
-    
+
+    // Detalle por consola
+    let detalle = "DETALLE DE COTIZACIÓN\n" +
+        "Cliente: " + nombre + "\n" +
+        "Productos cotizados:\n";
+
+    listaProductos.forEach(item => {
+        let montoUnitario= item.precio * item.cantidad;
+        let descUnitario = item.cantidad >= 3 ? montoUnitario * 0.10 : 0;
+        let totalUnitario = montoUnitario - descUnitario;
+
+        detalle += "- Ítem: " + item.nombre +
+            " | Cantidad: " + item.cantidad +
+            " | Precio unit.: $" + item.precio.toFixed(2) +
+            " | Subtotal ítem: $" + montoUnitario.toFixed(2) +
+            " | Desc.: -$" + descUnitario.toFixed(2) +
+            " | Total ítem: $" + totalUnitario.toFixed(2) + "\n";
+    });
+
+    detalle += "\nSubtotal general: $" + subtotal.toFixed(2);
+    detalle += "\nDescuento total: -$" + descuento.toFixed(2);
+    detalle += "\nTotal a pagar: $" + total.toFixed(2);
+    console.log(detalle);
 } else {
     alert("Cotización cancelada.");
 }
