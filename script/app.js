@@ -116,6 +116,21 @@ if (iniciar) {
     } while (continuar);
 
     total = subtotal - descuento;
+
+    // Resumen de cotizacion por alert
+    let resumen = "RESUMEN DE COTIZACIÓN\n" +
+        "Cliente: " + nombre + "\n" +
+        "Productos cotizados:\n";
+
+    listaProductos.forEach(item => {
+        resumen += "- " + item.nombre + ": " + item.cantidad + " x $" + item.precio + "\n";
+    });
+
+    resumen += "\nSubtotal: $" + subtotal.toFixed(2);
+    resumen += "\nDescuento: -$" + descuento.toFixed(2);
+    resumen += "\nTotal: $" + total.toFixed(2);
+    alert(resumen);
+    
 } else {
     alert("Cotización cancelada.");
 }
