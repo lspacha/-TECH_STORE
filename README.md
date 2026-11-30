@@ -27,7 +27,7 @@ sus precios y realizar cotizaciones mediante JavaScript.
 | Shakira Pacha | Estructura del Repositorio y Arquitectura HTML | @lspacha |
 | Integrante 2 | Diseño Visual y Layout CSS | @usuario2 |
 | Marlon Pasquel | Estilos Responsivos y Componentes CSS | @MPasquel2202 |
-| Integrante 4 | Lógica y Programación JavaScript | @usuario4 |
+| Christopher Benavides | Lógica y Programación JavaScript | @cabenavides9 |
 
 ## Instrucciones de Ejecución
 
