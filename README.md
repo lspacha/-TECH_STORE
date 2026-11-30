@@ -25,6 +25,7 @@ sus precios y realizar cotizaciones mediante JavaScript.
 | Nombre | Rol | Usuario de GitHub |
 | --- | --- | --- |
 | Shakira Pacha | Estructura del Repositorio y Arquitectura HTML | @lspacha |
+| Daniel Chicaiza| Diseño Visual y Layout CSS | @D4ni3l-Ch |
 | Integrante 2 | Diseño Visual y Layout CSS | @usuario2 |
 | Marlon Pasquel | Estilos Responsivos y Componentes CSS | @MPasquel2202 |
 | Christopher Benavides | Lógica y Programación JavaScript | @cabenavides9 |
